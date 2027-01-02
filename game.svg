@@ -27,38 +27,38 @@
     @keyframes matrix-stream { 0% { transform: translateY(0); } 100% { transform: translateY(340px); } }
     @keyframes sakura-flutter { 0% { transform: translate(0,-20px) rotate(0deg); opacity: 0; } 10% { opacity: 0.9; } 50% { transform: translate(28px,150px) rotate(180deg); } 90% { opacity: 0.9; } 100% { transform: translate(-12px,320px) rotate(360deg); opacity: 0; } }
     @keyframes ball-motion {
-      0.0% { transform: translate(99.2px, 247px); }
-      7.14% { transform: translate(99.2px, 247px); }
-      14.29% { transform: translate(99.2px, 247px); }
-      21.43% { transform: translate(99.2px, 247px); }
-      28.57% { transform: translate(99.2px, 247px); }
-      35.71% { transform: translate(99.2px, 247px); }
-      42.86% { transform: translate(99.2px, 247px); }
-      50.0% { transform: translate(99.2px, 247px); }
-      57.14% { transform: translate(99.2px, 247px); }
-      64.29% { transform: translate(99.2px, 247px); }
-      71.43% { transform: translate(99.2px, 247px); }
-      78.57% { transform: translate(99.2px, 247px); }
-      85.71% { transform: translate(99.2px, 247px); }
-      92.86% { transform: translate(99.2px, 247px); }
-      100.0% { transform: translate(99.2px, 247px); }
+      0.0% { transform: translate(557.9px, 247px); }
+      7.14% { transform: translate(557.9px, 247px); }
+      14.29% { transform: translate(557.9px, 247px); }
+      21.43% { transform: translate(557.9px, 247px); }
+      28.57% { transform: translate(557.9px, 247px); }
+      35.71% { transform: translate(557.9px, 247px); }
+      42.86% { transform: translate(557.9px, 247px); }
+      50.0% { transform: translate(557.9px, 247px); }
+      57.14% { transform: translate(557.9px, 247px); }
+      64.29% { transform: translate(557.9px, 247px); }
+      71.43% { transform: translate(557.9px, 247px); }
+      78.57% { transform: translate(557.9px, 247px); }
+      85.71% { transform: translate(557.9px, 247px); }
+      92.86% { transform: translate(557.9px, 247px); }
+      100.0% { transform: translate(557.9px, 247px); }
     }
     @keyframes paddle-motion {
-      0.0% { transform: translate(61.7px, 255px); }
-      7.14% { transform: translate(61.7px, 255px); }
-      14.29% { transform: translate(61.7px, 255px); }
-      21.43% { transform: translate(61.7px, 255px); }
-      28.57% { transform: translate(61.7px, 255px); }
-      35.71% { transform: translate(61.7px, 255px); }
-      42.86% { transform: translate(61.7px, 255px); }
-      50.0% { transform: translate(61.7px, 255px); }
-      57.14% { transform: translate(61.7px, 255px); }
-      64.29% { transform: translate(61.7px, 255px); }
-      71.43% { transform: translate(61.7px, 255px); }
-      78.57% { transform: translate(61.7px, 255px); }
-      85.71% { transform: translate(61.7px, 255px); }
-      92.86% { transform: translate(61.7px, 255px); }
-      100.0% { transform: translate(61.7px, 255px); }
+      0.0% { transform: translate(520.4px, 255px); }
+      7.14% { transform: translate(520.4px, 255px); }
+      14.29% { transform: translate(520.4px, 255px); }
+      21.43% { transform: translate(520.4px, 255px); }
+      28.57% { transform: translate(520.4px, 255px); }
+      35.71% { transform: translate(520.4px, 255px); }
+      42.86% { transform: translate(520.4px, 255px); }
+      50.0% { transform: translate(520.4px, 255px); }
+      57.14% { transform: translate(520.4px, 255px); }
+      64.29% { transform: translate(520.4px, 255px); }
+      71.43% { transform: translate(520.4px, 255px); }
+      78.57% { transform: translate(520.4px, 255px); }
+      85.71% { transform: translate(520.4px, 255px); }
+      92.86% { transform: translate(520.4px, 255px); }
+      100.0% { transform: translate(520.4px, 255px); }
     }
     @keyframes trail-0 {
       0.0%, 100.0% { opacity: 0; }
